@@ -13,6 +13,7 @@ general {
 
 order += "wireless _first_"
 order += "battery all"
+order += "volume master"
 #order += "disk /"
 order += "load"
 order += "memory"
@@ -30,6 +31,12 @@ ethernet _first_ {
 
 battery all {
         format = "%status %percentage"
+}
+
+volume master {
+        format = "Vol %volume"
+        format_muted = "Vol muted (%volume)"
+        device = "pulse"
 }
 
 disk "/" {
