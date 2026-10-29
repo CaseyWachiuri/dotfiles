@@ -1,8 +1,11 @@
 # ~/.config/ghostty/config.ghostty
 
-font-family = JetBrainsMono Nerd Font
+font-family = JetBrainsMonoNL Nerd Font
 font-style = SemiBold
 font-size = 13
+
+# disabling the bell icon
+bell-features = false
 
 # background-color = ffffff
 background-opacity = 1.0
