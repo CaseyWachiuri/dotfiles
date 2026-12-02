@@ -12,6 +12,8 @@ background-opacity = 1.0
 # background-image = ~/Pictures/wallpapers/crimescene.png
 # background-image-fit = stretch
 # background-image-opacity = 0.5
+#
+config-file = ?auto/theme.ghostty
 
-theme = Black Metal (Gorgoroth)
+# theme = Black Metal (Gorgoroth)
 shell-integration = bash
